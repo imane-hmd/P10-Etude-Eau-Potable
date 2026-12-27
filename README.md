@@ -132,7 +132,7 @@ Une actualisation régulière des données permettrait d'améliorer la pertinenc
 - [Support de présentation](./Livrables/Hamidouche_Imane_1_presentation_122026.pdf)
 - [Tableau de bord Power BI](./Livrables/Hamidouche_Imane_2_tableau_de_bord_DWFA_122026.pbix)
 - [Blueprint](./Livrables/Hamidouche_Imane_2_Blueprint_122026_ok.docx.pdf)
-- [Schéma relationnel](./Livrables/Schema_relationnel.webp)
+- [Schéma relationnel](./Livrables/Schema_relationnel.png)
 
 Le fichier PBIX est téléchargeable et consultable avec Power BI Desktop sous Windows. Les captures du tableau de bord sont également disponibles dans le support de présentation.
 

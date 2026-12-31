@@ -37,17 +37,19 @@ L'objectif est de concevoir un tableau de bord interactif permettant aux décide
 
 ## 2. Données exploitées
 
-L'étude repose sur cinq sources de données :
+L'étude repose sur cinq fichiers de données fournis dans le cadre de la mission.
 
-- Accès à l'eau potable.
-- Mortalité liée à l'eau insalubre (WASH).
-- Population et répartition urbaine/rurale.
-- Indice de stabilité politique.
-- Référentiel des pays et régions de l'OMS.
+| Fichier source | Contenu des données | Période |
+|---|---|---|
+| BasicAndSafelyManagedDrinkingWaterServices | Part de la population bénéficiant d'un accès de base ou sécurisé à l'eau potable, par pays et milieu urbain/rural | 2000–2017 |
+| MortalityRateAttributedToWater | Nombre de décès et taux de mortalité attribuables à des services d'eau, d'assainissement et d'hygiène insalubres (WASH) | 2016 |
+| Population | Population par pays, année et milieu urbain/rural | 2000–2018 |
+| PoliticalStability | Indice de stabilité politique par pays | 2000–2018 (2001 absent) |
+| RegionCountry | Référentiel géographique des pays et régions de l'Organisation mondiale de la santé (OMS) | Référentiel non historisé |
 
-Les données couvrent la période 2000-2018, à l'exception des données de mortalité WASH, disponibles pour 2016.
+**Qualité et limites des données :** la couverture géographique et temporelle varie selon les fichiers. Les contrôles réalisés portent notamment sur le typage des données, les formats numériques, les doublons, les espaces superflus dans les noms de pays et la cohérence des correspondances entre les sources. Les données de mortalité WASH sont limitées à 2016.
 
-La couverture géographique varie selon les sources, nécessitant un travail de contrôle et d'harmonisation.
+Les contrôles et les traitements de préparation sont présentés dans le [support de présentation – page 5](./Livrables/Hamidouche_Imane_1_presentation_122026.pdf#page=5).
 
 ## 3. Démarche analytique
 

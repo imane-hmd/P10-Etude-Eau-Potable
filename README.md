@@ -7,6 +7,22 @@
 **Projet réalisé dans le cadre du parcours Data Analyst – OpenClassrooms**  
 Décembre 2026
 
+---
+
+## Sommaire
+
+1. [Contexte et besoins métiers](#1-contexte-et-besoins-métiers)
+2. [Données exploitées](#2-données-exploitées)
+3. [Démarche analytique](#3-démarche-analytique)
+4. [Outils et méthodes](#4-outils-et-méthodes)
+5. [Principaux résultats](#5-principaux-résultats)
+6. [Recommandations et valeur ajoutée métier](#6-recommandations-et-valeur-ajoutée-métier)
+7. [Limites et perspectives d'amélioration](#7-limites-et-perspectives-damélioration)
+8. [Compétences mobilisées](#8-compétences-mobilisées)
+9. [Livrables et preuves associées](#9-livrables-et-preuves-associées)
+
+---
+
 ## 1. Contexte et besoins métiers
 
 L'ONG Drinking Water For All (DWFA) œuvre pour améliorer durablement l'accès à l'eau potable dans le monde.

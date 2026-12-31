@@ -1,5 +1,7 @@
 # Projet 10 – Étude sur l'accès à l'eau potable
 
+<img src="./Visuels/Logo_DWFA.webp" width="300" alt="Logo DWFA – Drinking Water For All">
+
 ## DWFA – Identification des zones prioritaires d'intervention
 
 **Projet réalisé dans le cadre du parcours Data Analyst – OpenClassrooms**  
